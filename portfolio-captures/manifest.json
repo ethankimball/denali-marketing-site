@@ -1,29 +1,110 @@
 {
-  "taylors-field-forest": {
-    "tiles": 11,
-    "width": 1000,
-    "height": 8120
-  },
   "barnes-tree": {
-    "tiles": 10,
-    "width": 1000,
-    "height": 7557
+    "desktop": {
+      "tiles": 13,
+      "width": 1200,
+      "height": 10925,
+      "extension": "jpg",
+      "tileHeight": 900,
+      "title": "Tree Service Near Haverhill NH | Barnes Tree & Landscape"
+    },
+    "phone": {
+      "tiles": 16,
+      "width": 390,
+      "height": 13094,
+      "extension": "jpg",
+      "tileHeight": 844,
+      "title": "Tree Service Near Haverhill NH | Barnes Tree & Landscape"
+    }
   },
   "moosilauke-candies": {
-    "tiles": 7,
-    "width": 1000,
-    "height": 5053
+    "desktop": {
+      "tiles": 12,
+      "width": 1200,
+      "height": 10048,
+      "extension": "jpg",
+      "tileHeight": 900,
+      "title": "Woodsville, NH Candy Shop | Mount Moosilauke Candies"
+    },
+    "phone": {
+      "tiles": 15,
+      "width": 390,
+      "height": 12125,
+      "extension": "jpg",
+      "tileHeight": 844,
+      "title": "Woodsville, NH Candy Shop | Mount Moosilauke Candies"
+    }
   },
   "bunz-n-chix": {
-    "tiles": 7,
-    "width": 1000,
-    "height": 5292,
-    "extension": "png"
+    "desktop": {
+      "tiles": 7,
+      "width": 1200,
+      "height": 6172,
+      "extension": "jpg",
+      "tileHeight": 900,
+      "title": "Bunz N Chix - Kyle, TX"
+    },
+    "phone": {
+      "tiles": 9,
+      "width": 390,
+      "height": 6810,
+      "extension": "jpg",
+      "tileHeight": 844,
+      "title": "Bunz N Chix - Kyle, TX"
+    }
   },
   "no-more-junk-dallas": {
-    "tiles": 6,
-    "width": 1000,
-    "height": 4550,
-    "extension": "png"
+    "desktop": {
+      "tiles": 6,
+      "width": 1200,
+      "height": 4531,
+      "extension": "jpg",
+      "tileHeight": 900,
+      "title": "Park Cities & Preston Hollow Junk Removal | No More Junk"
+    },
+    "phone": {
+      "tiles": 8,
+      "width": 480,
+      "height": 6027,
+      "extension": "jpg",
+      "tileHeight": 844,
+      "title": "Park Cities & Preston Hollow Junk Removal | No More Junk"
+    }
+  },
+  "taylors-field-forest": {
+    "desktop": {
+      "tiles": 10,
+      "width": 1200,
+      "height": 8615,
+      "extension": "jpg",
+      "tileHeight": 900,
+      "title": "Taylor's Field and Forest | Lawn Care & Field Mowing in Pike, NH"
+    },
+    "phone": {
+      "tiles": 12,
+      "width": 390,
+      "height": 9931,
+      "extension": "jpg",
+      "tileHeight": 844,
+      "title": "Taylor's Field and Forest | Lawn Care & Field Mowing in Pike, NH"
+    }
+  },
+  "relentless-pursuit": {
+    "desktop": {
+      "tiles": 8,
+      "width": 1200,
+      "height": 7047,
+      "extension": "jpg",
+      "tileHeight": 900,
+      "title": "Christian Fitness Coaching for Men | Relentless Pursuit 247"
+    },
+    "phone": {
+      "tiles": 12,
+      "width": 390,
+      "height": 9711,
+      "extension": "jpg",
+      "tileHeight": 844,
+      "title": "Christian Fitness Coaching for Men | Relentless Pursuit 247"
+    }
   }
 }

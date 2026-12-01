@@ -136,6 +136,10 @@
 .portfolio-preview-scroll{position:relative;background:#fff;color:#111}.portfolio-capture{min-height:0!important;max-height:calc(100% - 34px);overflow-x:hidden;contain:layout paint;isolation:isolate;font-size:0}.capture-tile{display:block;width:100%;height:auto}.portfolio-card:not([data-active="true"]) .portfolio-capture{visibility:hidden;opacity:0}.blueprint-preview{position:absolute;z-index:4;inset:49px 12px 12px;width:calc(100% - 24px);height:calc(100% - 61px);display:none;object-fit:cover;object-position:top;filter:grayscale(1) brightness(1.7) contrast(1.18) opacity(.82) drop-shadow(0 0 3px rgba(253,253,255,.9)) drop-shadow(0 0 11px rgba(229,232,245,.48));mix-blend-mode:screen;opacity:.94;pointer-events:none}.portfolio-card:not([data-active="true"]) .blueprint-preview{display:block}.portfolio-card[data-active="true"] .portfolio-preview-scroll{cursor:ns-resize}.portfolio-card[data-active="true"] .portfolio-preview-scroll:after{content:'SCROLL TO EXPLORE';position:sticky;z-index:8;display:block;left:100%;bottom:10px;width:max-content;margin:-30px 10px 8px auto;padding:6px 9px;background:rgba(13,12,48,.82);color:#fff;font:700 8px/1 Manrope,Arial,sans-serif;letter-spacing:.12em;pointer-events:none;backdrop-filter:blur(6px)}
 .portfolio-meta{bottom:-78px;align-items:center}.portfolio-meta-actions{display:flex;align-items:center;gap:12px}.portfolio-live-link{position:relative;z-index:20;display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border:1px solid rgba(253,253,255,.72);border-radius:50%;color:var(--white);font:700 11px/1 Manrope,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:transform .25s var(--ease),background .25s,border-color .25s}.portfolio-live-link svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.portfolio-live-link:hover,.portfolio-live-link:focus-visible{transform:translateY(-2px) rotate(-1deg);background:rgba(253,253,255,.12);border-color:var(--white)}
 @media(max-width:600px){.portfolio-capture{max-height:calc(100% - 27px)}.blueprint-preview{inset:36px 9px 10px;width:calc(100% - 18px);height:calc(100% - 46px)}.portfolio-card[data-active="true"] .portfolio-preview-scroll:after{font-size:7px;bottom:7px;margin-right:7px}.portfolio-meta{bottom:-88px}.portfolio-meta-actions{margin-left:auto}.portfolio-live-link{padding:9px 11px;font-size:11px}.portfolio-live-link svg{width:15px}}
+.portfolio-device-switch{position:relative;z-index:25;display:flex;width:max-content;margin:0 auto 22px;padding:4px;border:1px solid rgba(229,232,245,.28);border-radius:999px;background:rgba(23,19,94,.32);box-shadow:inset 0 0 18px rgba(78,89,206,.12)}.portfolio-device-button{min-width:112px;min-height:44px;padding:10px 20px;border:0;border-radius:999px;background:transparent;color:rgba(229,232,245,.72);font:650 11px/1 Manrope,Arial,sans-serif;letter-spacing:.04em;cursor:pointer;transition:background .25s ease,color .25s ease,box-shadow .25s ease}.portfolio-device-button:hover{color:var(--white)}.portfolio-device-button[aria-pressed="true"]{background:rgba(229,232,245,.96);color:var(--indigo);box-shadow:0 8px 22px rgba(10,7,58,.28)}.portfolio-device-button:focus-visible{outline:2px solid var(--white);outline-offset:3px}
+.portfolio-shell[data-device="phone"] .portfolio-orbit{min-height:820px}.portfolio-shell[data-device="phone"] .portfolio-card{width:360px;height:620px;max-width:76vw}.portfolio-shell[data-device="phone"] .portfolio-card:before,.portfolio-shell[data-device="phone"] .portfolio-card:after{display:none}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .portfolio-browser{padding:12px 12px 17px;border-radius:46px;background:linear-gradient(145deg,#eef1fb 0,#c8cdec 30%,#737bd8 72%,#302a9a 100%);box-shadow:inset 0 1px 0 rgba(253,253,255,.95),inset 0 -2px 0 rgba(33,27,132,.55),0 0 0 2px rgba(229,232,245,.22),0 34px 90px rgba(10,7,58,.52)}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .portfolio-browser:after{inset:5px;border-radius:41px;border-color:rgba(33,27,132,.25)}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .portfolio-browser:before{inset:45px 12px 17px;border-radius:0 0 32px 32px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .browser-bar{position:relative;height:33px;margin:0;padding:0 10px;justify-content:center;border-bottom:0}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .browser-bar:before{content:'';position:absolute;top:5px;left:50%;width:56px;height:5px;transform:translateX(-50%);border-radius:99px;background:rgba(33,27,132,.38)}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .browser-mark{display:none}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .browser-address{margin:13px 0 0;max-width:92%;font-size:7px;letter-spacing:.04em;opacity:.55}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .mini-scroll{height:calc(100% - 33px);border-radius:7px 7px 31px 31px}.portfolio-shell[data-device="phone"] .portfolio-meta{width:420px;max-width:82vw;bottom:-108px}.portfolio-shell[data-device="phone"] .blueprint-preview{object-position:top center}
+@media(max-width:600px){.portfolio-device-switch{margin-bottom:14px}.portfolio-device-button{min-width:104px;min-height:44px;padding-inline:16px}.portfolio-shell[data-device="phone"] .portfolio-orbit{min-height:660px}.portfolio-shell[data-device="phone"] .portfolio-card{width:300px;max-width:82vw;height:505px;top:8px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .portfolio-browser{padding:9px 9px 13px;border-radius:38px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .portfolio-browser:after{border-radius:34px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .portfolio-browser:before{inset:39px 9px 13px;border-radius:0 0 26px 26px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .browser-bar{height:30px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .browser-bar:before{top:4px;width:48px;height:4px}.portfolio-shell[data-device="phone"] .portfolio-card[data-active="true"] .mini-scroll{height:calc(100% - 30px);border-radius:5px 5px 25px 25px}.portfolio-shell[data-device="phone"] .portfolio-meta{width:300px;max-width:82vw;bottom:-86px}.portfolio-shell[data-device="desktop"] .portfolio-orbit{min-height:630px}}
+@media(prefers-reduced-motion:reduce){.portfolio-device-button{transition:none}}
 
 /* October content system: premium monthly positioning in the established blueprint world. */
 .nav-links{gap:22px;font-size:11px}.copy h1{font-size:clamp(50px,4.9vw,76px)}.copy h1 .proof-line{font-size:.72em;line-height:1.1}.copy p.hero-proof{max-width:520px;margin:21px 0 0;color:rgba(229,232,245,.72);font-size:10px;line-height:1.5;letter-spacing:.025em}.portfolio-action,.section-action{position:relative;z-index:2;display:flex;width:max-content;align-items:center;gap:13px;margin:24px auto 0;padding:9px 2px;color:var(--white);font-size:12px;font-weight:700}.portfolio-action:after,.section-action:after{content:'';position:absolute;inset:-8px -16px;border:1px solid rgba(253,253,255,.72);border-radius:48% 54% 45% 53%;transform:rotate(-2deg);pointer-events:none}.portfolio-action .cta-arrow,.section-action .cta-arrow{width:28px}.portfolio-action:hover,.section-action:hover{transform:translateY(-2px)}
@@ -434,32 +438,40 @@
 <section class="chapter work" id="work" aria-labelledby="work-title">
 <div class="work-intro" data-reveal><div class="section-copy"><h2 id="work-title">The work speaks.</h2><p>No recycled layouts. No copy-and-paste designs. Just websites built to give every business a look of its own.<br><br>Different businesses. Different personalities. Different websites.</p></div></div>
 <a class="portfolio-action" href="free-demo.html">Get your free demo <svg class="cta-arrow" viewBox="0 0 30 24" aria-hidden="true"><path d="M2 21C7 22 8 16 12 16C16 16 14 11 19 10C22 9 23 7 25 3M19 4l6-1-1 6"/></svg></a>
-<div class="portfolio-shell" id="portfolio-gallery" data-reveal>
-<div class="portfolio-orbit" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Five scrollable website previews. Use the arrow keys or buttons to choose a site.">
+<div class="portfolio-device-switch" role="group" aria-label="Preview device">
+<button class="portfolio-device-button" type="button" data-portfolio-device="desktop" aria-pressed="true">Desktop</button>
+<button class="portfolio-device-button" type="button" data-portfolio-device="phone" aria-pressed="false">Phone</button>
+</div>
+<div class="portfolio-shell" id="portfolio-gallery" data-device="desktop" data-reveal>
+<div class="portfolio-orbit" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Six scrollable website previews. Use the arrow keys or buttons to choose a site.">
 <div class="portfolio-arc" aria-hidden="true"></div>
 
 <article class="portfolio-card" data-project="0" data-active="true" aria-label="Barnes Tree and Landscape, selected">
 <div class="portfolio-browser"><div class="browser-bar" aria-hidden="true"><i class="browser-mark"></i><i class="browser-mark"></i><i class="browser-mark"></i><span class="browser-address">barnestreeandlandscape.com</span></div>
-<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="barnes-tree" data-tiles="10" tabindex="0" aria-label="Scrollable screenshot of Barnes Tree and Landscape website"></div><img class="blueprint-preview" src="portfolio-captures/barnes-tree/blueprint.webp" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Barnes Tree &amp; Landscape</strong><br>Tree service website</span><div class="portfolio-meta-actions"><a class="portfolio-live-link" href="https://barnestreeandlandscape.com/">View live website <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6"/></svg></a></div></footer></article>
+<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="barnes-tree" tabindex="0" aria-label="Scrollable screenshot of Barnes Tree and Landscape website"></div><img class="blueprint-preview" src="portfolio-captures/barnes-tree/desktop/blueprint.jpg" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Barnes Tree &amp; Landscape</strong><br>Tree service website</span><div class="portfolio-meta-actions"><a class="portfolio-live-link" href="https://barnestreeandlandscape.com/">View live website <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6"/></svg></a></div></footer></article>
 
 <article class="portfolio-card" data-project="1" data-active="false" aria-label="Mount Moosilauke Candies">
 <div class="portfolio-browser"><div class="browser-bar" aria-hidden="true"><i class="browser-mark"></i><i class="browser-mark"></i><i class="browser-mark"></i><span class="browser-address">mountmoosilaukecandies.com</span></div>
-<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="moosilauke-candies" data-tiles="7" tabindex="-1" aria-label="Scrollable screenshot of Mount Moosilauke Candies website"></div><img class="blueprint-preview" src="portfolio-captures/moosilauke-candies/blueprint.webp" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Mount Moosilauke Candies</strong><br>Candy shop website</span><span>scroll-only preview</span></footer></article>
+<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="moosilauke-candies" tabindex="-1" aria-label="Scrollable screenshot of Mount Moosilauke Candies website"></div><img class="blueprint-preview" src="portfolio-captures/moosilauke-candies/desktop/blueprint.jpg" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Mount Moosilauke Candies</strong><br>Candy shop website</span><span>scroll-only preview</span></footer></article>
 
 <article class="portfolio-card" data-project="2" data-active="false" aria-label="Bunz N Chix">
 <div class="portfolio-browser"><div class="browser-bar" aria-hidden="true"><i class="browser-mark"></i><i class="browser-mark"></i><i class="browser-mark"></i><span class="browser-address">bunznchix.com</span></div>
-<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="bunz-n-chix" data-tiles="7" data-ext="png" tabindex="-1" aria-label="Scrollable screenshot of Bunz N Chix website"></div><img class="blueprint-preview" src="portfolio-captures/bunz-n-chix/blueprint.png" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Bunz N Chix</strong><br>Restaurant website</span><span>scroll-only preview</span></footer></article>
+<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="bunz-n-chix" tabindex="-1" aria-label="Scrollable screenshot of Bunz N Chix website"></div><img class="blueprint-preview" src="portfolio-captures/bunz-n-chix/desktop/blueprint.jpg" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Bunz N Chix</strong><br>Restaurant website</span><span>scroll-only preview</span></footer></article>
 
 <article class="portfolio-card" data-project="3" data-active="false" aria-label="No More Junk Dallas">
 <div class="portfolio-browser"><div class="browser-bar" aria-hidden="true"><i class="browser-mark"></i><i class="browser-mark"></i><i class="browser-mark"></i><span class="browser-address">nomorejunk.net</span></div>
-<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="no-more-junk-dallas" data-tiles="6" data-ext="png" tabindex="-1" aria-label="Scrollable screenshot of the No More Junk estimate funnel"></div><img class="blueprint-preview" src="portfolio-captures/no-more-junk-dallas/blueprint.png" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>No More Junk</strong><br>Junk removal estimate funnel</span><span>scroll-only preview</span></footer></article>
+<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="no-more-junk-dallas" tabindex="-1" aria-label="Scrollable screenshot of the No More Junk estimate funnel"></div><img class="blueprint-preview" src="portfolio-captures/no-more-junk-dallas/desktop/blueprint.jpg" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>No More Junk</strong><br>Junk removal estimate funnel</span><span>scroll-only preview</span></footer></article>
 
 <article class="portfolio-card" data-project="4" data-active="false" aria-label="Taylor's Field and Forest">
 <div class="portfolio-browser"><div class="browser-bar" aria-hidden="true"><i class="browser-mark"></i><i class="browser-mark"></i><i class="browser-mark"></i><span class="browser-address">taylorsfieldandforest.com</span></div>
-<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="taylors-field-forest" data-tiles="11" tabindex="-1" aria-label="Scrollable screenshot of Taylor's Field and Forest website"></div><img class="blueprint-preview" src="portfolio-captures/taylors-field-forest/blueprint.webp" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Taylor's Field &amp; Forest</strong><br>Property services website</span><div class="portfolio-meta-actions"><a class="portfolio-live-link" href="https://taylorsfieldandforest.com/">View live website <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6"/></svg></a></div></footer></article>
+<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="taylors-field-forest" tabindex="-1" aria-label="Scrollable screenshot of Taylor's Field and Forest website"></div><img class="blueprint-preview" src="portfolio-captures/taylors-field-forest/desktop/blueprint.jpg" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Taylor's Field &amp; Forest</strong><br>Property services website</span><div class="portfolio-meta-actions"><a class="portfolio-live-link" href="https://taylorsfieldandforest.com/">View live website <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6"/></svg></a></div></footer></article>
+
+<article class="portfolio-card" data-project="5" data-active="false" aria-label="Relentless Pursuit">
+<div class="portfolio-browser"><div class="browser-bar" aria-hidden="true"><i class="browser-mark"></i><i class="browser-mark"></i><i class="browser-mark"></i><span class="browser-address">relentlesspursuit247.com</span></div>
+<div class="mini-scroll portfolio-preview-scroll portfolio-capture" data-capture="relentless-pursuit" tabindex="-1" aria-label="Scrollable screenshot of the Relentless Pursuit website"></div><img class="blueprint-preview" src="portfolio-captures/relentless-pursuit/desktop/blueprint.jpg" alt="" aria-hidden="true"></div><footer class="portfolio-meta"><span><strong>Relentless Pursuit</strong><br>Christian fitness coaching website</span><span>scroll-only preview</span></footer></article>
 </div>
-<div class="portfolio-controls"><button class="portfolio-control portfolio-prev" type="button" aria-label="Previous sample site">←</button><span class="portfolio-count" aria-live="polite">01 / 05</span><button class="portfolio-control portfolio-next" type="button" aria-label="Next sample site">→</button></div>
-<p class="portfolio-note">Scroll each homepage to explore the design. Links and forms inside the previews are intentionally disabled.</p>
+<div class="portfolio-controls"><button class="portfolio-control portfolio-prev" type="button" aria-label="Previous sample site">←</button><span class="portfolio-count" aria-live="polite">01 / 06</span><button class="portfolio-control portfolio-next" type="button" aria-label="Next sample site">→</button></div>
+<p class="portfolio-note">Choose a device, then scroll each homepage. Links and forms inside the previews are intentionally disabled.</p>
 </div>
 </section>
 
@@ -947,54 +959,62 @@
   document.querySelector('.review-next')?.addEventListener('click', () => showReview(reviewIndex + 1));
   reviewDots.forEach((dot, index) => dot.addEventListener('click', () => showReview(index)));
   const portfolio = document.querySelector('.portfolio-orbit');
+  const portfolioShell = document.querySelector('.portfolio-shell');
   const portfolioCards = [...document.querySelectorAll('.portfolio-card')];
+  const portfolioDeviceButtons = [...document.querySelectorAll('[data-portfolio-device]')];
   const portfolioCount = document.querySelector('.portfolio-count');
   const requestedProject = Number(new URLSearchParams(location.search).get('project'));
   let portfolioIndex = Number.isInteger(requestedProject) && requestedProject >= 0 && requestedProject < portfolioCards.length ? requestedProject : 0;
+  let portfolioDevice = innerWidth <= 600 ? 'phone' : 'desktop';
+  let portfolioDeviceLocked = false;
   let wheelLocked = false;
   let pointerStart = null;
-  const portfolioCaptureVersion = '20261118-junk-funnel-2';
-  const portfolioCaptureHeights = {
-    'taylors-field-forest': 8120,
-    'barnes-tree': 7557,
-    'moosilauke-candies': 5053,
-    'bunz-n-chix': 5292,
-    'no-more-junk-dallas': 4550
+  const portfolioCaptureVersion = '20261201-portfolio-refresh';
+  const portfolioCaptureManifest = {
+    'barnes-tree': { desktop: { tiles: 13, width: 1200, height: 10925, tileHeight: 900 }, phone: { tiles: 16, width: 390, height: 13094, tileHeight: 844 } },
+    'moosilauke-candies': { desktop: { tiles: 12, width: 1200, height: 10048, tileHeight: 900 }, phone: { tiles: 15, width: 390, height: 12125, tileHeight: 844 } },
+    'bunz-n-chix': { desktop: { tiles: 7, width: 1200, height: 6172, tileHeight: 900 }, phone: { tiles: 9, width: 390, height: 6810, tileHeight: 844 } },
+    'no-more-junk-dallas': { desktop: { tiles: 6, width: 1200, height: 4531, tileHeight: 900 }, phone: { tiles: 8, width: 480, height: 6027, tileHeight: 844 } },
+    'taylors-field-forest': { desktop: { tiles: 10, width: 1200, height: 8615, tileHeight: 900 }, phone: { tiles: 12, width: 390, height: 9931, tileHeight: 844 } },
+    'relentless-pursuit': { desktop: { tiles: 8, width: 1200, height: 7047, tileHeight: 900 }, phone: { tiles: 12, width: 390, height: 9711, tileHeight: 844 } }
   };
   const loadPortfolioCapture = (card) => {
     const capture = card.querySelector('.portfolio-capture');
-    if (!capture || capture.dataset.loaded === 'true') return;
+    if (!capture || capture.dataset.loadedDevice === portfolioDevice) return;
     const slug = capture.dataset.capture;
-    const tileCount = Number(capture.dataset.tiles);
-    if (!slug || !tileCount) return;
+    const config = portfolioCaptureManifest[slug]?.[portfolioDevice];
+    if (!slug || !config) return;
+    capture.replaceChildren();
+    capture.scrollTop = 0;
     const fragment = document.createDocumentFragment();
-    for (let index = 1; index <= tileCount; index += 1) {
+    for (let index = 1; index <= config.tiles; index += 1) {
       const image = new Image();
       image.className = 'capture-tile';
-      const extension = capture.dataset.ext || 'webp';
-      image.src = `portfolio-captures/${slug}/${String(index).padStart(2, '0')}.${extension}?v=${portfolioCaptureVersion}`;
+      image.src = `portfolio-captures/${slug}/${portfolioDevice}/${String(index).padStart(2, '0')}.jpg?v=${portfolioCaptureVersion}`;
       image.alt = '';
       image.decoding = 'async';
       image.loading = 'eager';
       if (index <= 2) image.fetchPriority = 'high';
-      image.width = 1000;
-      image.height = Math.min(760, Math.max(1, (portfolioCaptureHeights[slug] || tileCount * 760) - (index - 1) * 760));
+      image.width = config.width;
+      image.height = Math.min(config.tileHeight, Math.max(1, config.height - (index - 1) * config.tileHeight));
       fragment.append(image);
     }
     capture.append(fragment);
-    capture.dataset.loaded = 'true';
+    capture.dataset.loadedDevice = portfolioDevice;
   };
   const unloadPortfolioCapture = (card) => {
     const capture = card.querySelector('.portfolio-capture');
-    if (!capture || capture.dataset.loaded !== 'true') return;
+    if (!capture || !capture.dataset.loadedDevice) return;
     capture.replaceChildren();
-    capture.dataset.loaded = 'false';
+    delete capture.dataset.loadedDevice;
     capture.scrollTop = 0;
   };
   const positionPortfolio = () => {
     const mobile = innerWidth < 700;
     const xStep = mobile ? Math.min(innerWidth * .44, 210) : Math.min(innerWidth * .295, 410);
     const slots = {
+      '-3': { x: 0, y: mobile ? -60 : -90, r: 0, scale: .2, opacity: 0, z: 0 },
+      '3': { x: 0, y: mobile ? -60 : -90, r: 0, scale: .2, opacity: 0, z: 0 },
       '-2': { x: -xStep * 1.62, y: mobile ? -12 : -30, r: -16, scale: mobile ? .29 : .3, opacity: 1, z: 1 },
       '-1': { x: -xStep, y: mobile ? 20 : 14, r: -9, scale: mobile ? .5 : .5, opacity: 1, z: 4 },
       '0': { x: 0, y: mobile ? 54 : 76, r: 0, scale: 1, opacity: 1, z: 10 },
@@ -1027,6 +1047,21 @@
     portfolioIndex = (next + portfolioCards.length) % portfolioCards.length;
     positionPortfolio();
   };
+  const setPortfolioDevice = (device, locked = true) => {
+    if (!portfolioCaptureManifest[portfolioCards[portfolioIndex]?.querySelector('.portfolio-capture')?.dataset.capture]?.[device]) return;
+    portfolioDevice = device;
+    portfolioDeviceLocked = locked;
+    if (portfolioShell) portfolioShell.dataset.device = device;
+    portfolioDeviceButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.portfolioDevice === device)));
+    portfolioCards.forEach((card) => {
+      const slug = card.querySelector('.portfolio-capture')?.dataset.capture;
+      const blueprint = card.querySelector('.blueprint-preview');
+      if (blueprint && slug) blueprint.src = `portfolio-captures/${slug}/${device}/blueprint.jpg?v=${portfolioCaptureVersion}`;
+      unloadPortfolioCapture(card);
+    });
+    positionPortfolio();
+  };
+  portfolioDeviceButtons.forEach((button) => button.addEventListener('click', () => setPortfolioDevice(button.dataset.portfolioDevice)));
   portfolioCards.forEach((card, index) => card.addEventListener('click', (event) => {
     if (index === portfolioIndex || event.target.closest('.mini-scroll')) return;
     showPortfolio(index);
@@ -1054,8 +1089,14 @@
     pointerStart = null;
     if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.25) showPortfolio(portfolioIndex + (dx < 0 ? 1 : -1));
   });
-  addEventListener('resize', positionPortfolio, { passive: true });
-  positionPortfolio();
+  addEventListener('resize', () => {
+    if (!portfolioDeviceLocked) {
+      const responsiveDevice = innerWidth <= 600 ? 'phone' : 'desktop';
+      if (responsiveDevice !== portfolioDevice) setPortfolioDevice(responsiveDevice, false);
+      else positionPortfolio();
+    } else positionPortfolio();
+  }, { passive: true });
+  setPortfolioDevice(portfolioDevice, false);
   if (reduced.matches) {
     revealItems.forEach((item) => item.classList.add('seen'));
     return;
